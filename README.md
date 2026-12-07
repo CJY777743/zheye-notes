@@ -36,4 +36,4 @@ AI 指令把原文限定为唯一事实来源，只允许删重、分段、改�
 
 ## GitHub Pages
 
-仓库已包含 `.github/workflows/pages.yml`。推送到 `main` 分支后，在仓库的 `Settings > Pages` 中把 Source 设为 `GitHub Actions`，即可自动部署。
+仓库使用 `main` 分支根目录直接发布。页面文件更新并推送到 `main` 后，GitHub Pages 会自动重新构建，不需要额外的部署工作流。
